@@ -15,7 +15,7 @@ instance = ec2.create_instances(
             'Tags': [
                 {
                     'Key': 'Name',
-                    'Value': 'MyPythonEC2'
+                    'Value': 'linux'
                 }
             ]
         }
